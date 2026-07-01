@@ -1,0 +1,33 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.container{
+    display: grid;
+    grid-template-columns: 350px 350px 350px;
+    gap: 20px;
+}
+.box1{
+    background: red;
+    height: 200px;
+}
+.box2{
+    background: yellow;
+    height: 150px;
+}
+.box3{
+    background: lightgreen;
+    height: 300px;
+}
+.box4{
+    background: brown;
+    height: 250px;
+}
+.box5{
+    background: aqua;
+    height: 100px;
+}
+.box6{
+    background: blue;
+    height: 250px;
+}
